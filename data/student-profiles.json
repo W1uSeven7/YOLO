@@ -1,0 +1,118 @@
+{
+  "version": "MVP V1.0",
+  "scenario": "海关入境",
+  "simulation_notice": "以下为虚拟练习身份，不代表实际录取、签证或项目安排。",
+  "student_name_source": "global_name",
+  "profiles": [
+    {
+      "id": "IM-001",
+      "school": "Purdue University",
+      "major": "Computer Science",
+      "program": "本科",
+      "visa_type": "F-1",
+      "expected_stay": "超过3年",
+      "destination_city": "West Lafayette, Indiana",
+      "accommodation": "学校宿舍",
+      "funding_source": "Parental Support"
+    },
+    {
+      "id": "IM-002",
+      "school": "Boston University",
+      "major": "Economics",
+      "program": "本科",
+      "visa_type": "F-1",
+      "expected_stay": "超过3年",
+      "destination_city": "Boston, Massachusetts",
+      "accommodation": "学校宿舍",
+      "funding_source": "Multiple Funding Sources"
+    },
+    {
+      "id": "IM-003",
+      "school": "New York University",
+      "major": "Data Science",
+      "program": "硕士",
+      "visa_type": "F-1",
+      "expected_stay": "1～3年",
+      "destination_city": "New York, New York",
+      "accommodation": "校外租房",
+      "funding_source": "Parental Support"
+    },
+    {
+      "id": "IM-004",
+      "school": "University of Michigan, Ann Arbor",
+      "major": "Information Science",
+      "program": "硕士",
+      "visa_type": "F-1",
+      "expected_stay": "1～3年",
+      "destination_city": "Ann Arbor, Michigan",
+      "accommodation": "校外租房",
+      "funding_source": "University Scholarship"
+    },
+    {
+      "id": "IM-005",
+      "school": "University of California, San Diego",
+      "major": "Computer Science",
+      "program": "访学",
+      "visa_type": "F-1",
+      "expected_stay": "3～6个月",
+      "destination_city": "San Diego, California",
+      "accommodation": "寄宿家庭",
+      "funding_source": "Self-funded"
+    },
+    {
+      "id": "IM-006",
+      "school": "University of California, Berkeley",
+      "major": "Economics",
+      "program": "访学",
+      "visa_type": "F-1",
+      "expected_stay": "6～12个月",
+      "destination_city": "Berkeley, California",
+      "accommodation": "校外租房",
+      "funding_source": "Financial Support from Relatives"
+    },
+    {
+      "id": "IM-007",
+      "school": "University of Washington",
+      "major": "Sociology",
+      "program": "交换",
+      "visa_type": "J-1",
+      "expected_stay": "3～6个月",
+      "destination_city": "Seattle, Washington",
+      "accommodation": "学校宿舍",
+      "funding_source": "Parental Support"
+    },
+    {
+      "id": "IM-008",
+      "school": "University of California, Irvine",
+      "major": "Psychology",
+      "program": "交换",
+      "visa_type": "J-1",
+      "expected_stay": "6～12个月",
+      "destination_city": "Irvine, California",
+      "accommodation": "学校宿舍",
+      "funding_source": "University Scholarship"
+    },
+    {
+      "id": "IM-009",
+      "school": "University of California, Berkeley",
+      "major": "Economics",
+      "program": "短期研学",
+      "visa_type": "F-1",
+      "expected_stay": "不满1个月",
+      "destination_city": "Berkeley, California",
+      "accommodation": "酒店",
+      "funding_source": "Self-funded"
+    },
+    {
+      "id": "IM-010",
+      "school": "University of California, Los Angeles",
+      "major": "Communication",
+      "program": "短期研学",
+      "visa_type": "F-1",
+      "expected_stay": "1～3个月",
+      "destination_city": "Los Angeles, California",
+      "accommodation": "寄宿家庭",
+      "funding_source": "Parental Support"
+    }
+  ]
+}

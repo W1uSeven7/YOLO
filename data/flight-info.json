@@ -1,0 +1,50 @@
+{
+  "version": "MVP V1.0",
+  "scenario": "机场值机",
+  "simulation_notice": "航班、座位和行李政策均为虚拟教学数据。",
+  "flight": {
+    "passenger_name_source": "global_name",
+    "airline": "YOLO Airlines",
+    "flight_number": "YL218",
+    "departure_airport": {
+      "name": "Chicago O'Hare International Airport",
+      "iata_code": "ORD"
+    },
+    "arrival_airport": {
+      "name": "Boston Logan International Airport",
+      "iata_code": "BOS"
+    },
+    "departure_time": "10:30 AM",
+    "boarding_time": "9:50 AM",
+    "boarding_gate": "B12",
+    "cabin_class": "Economy Class",
+    "booking_status": "Confirmed"
+  },
+  "checked_baggage": {
+    "free_bag_count": 1,
+    "max_weight_kg_per_bag": 23,
+    "simulated_bag_weight_kg": 18,
+    "overweight_fee": {
+      "amount": 50,
+      "currency": "USD",
+      "applies_in_current_scenario": false,
+      "condition": "仅在后续配置的超重异常场景中使用。"
+    }
+  },
+  "available_seats": [
+    {"number": "12A", "position": "window", "wing_location": "away_from_wing"},
+    {"number": "14C", "position": "aisle", "wing_location": "away_from_wing"},
+    {"number": "22F", "position": "window", "wing_location": "over_wing"},
+    {"number": "26D", "position": "aisle", "wing_location": "away_from_wing"},
+    {"number": "26B", "position": "middle", "wing_location": "away_from_wing"}
+  ],
+  "booking_card_fields": [
+    "passenger_name",
+    "airline",
+    "flight_number",
+    "departure_airport",
+    "arrival_airport",
+    "departure_time",
+    "cabin_class"
+  ]
+}
